@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Ivan",
+    "email": "ivan@gmail.com",
+    "birthday": "1990-05-14",
+    "group_name": "Friends",
+    "phones": [
+      {
+        "phone": "+77001234567",
+        "type": "mobile"
+      }
+    ]
+  },
+  {
+    "name": "ii",
+    "email": "oo",
+    "birthday": "1999-07-11",
+    "group_name": "333",
+    "phones": [
+      {
+        "phone": "mobile",
+        "type": null
+      }
+    ]
+  },
+  {
+    "name": "q",
+    "email": "www",
+    "birthday": null,
+    "group_name": "family",
+    "phones": [
+      {
+        "phone": "222",
+        "type": "mobile"
+      }
+    ]
+  },
+  {
+    "name": "qqq",
+    "email": "qwerty@mail.com",
+    "birthday": "2011-11-22",
+    "group_name": "friends",
+    "phones": [
+      {
+        "phone": "111",
+        "type": "mobile"
+      },
+      {
+        "phone": "3542656",
+        "type": "work"
+      }
+    ]
+  },
+  {
+    "name": "иван",
+    "email": "iivan@gmail.com",
+    "birthday": "1990-05-14",
+    "group_name": "Friends",
+    "phones": [
+      {
+        "phone": "+77001234566",
+        "type": "mobile"
+      }
+    ]
+  }
+]

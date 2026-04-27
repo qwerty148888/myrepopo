@@ -1,0 +1,7 @@
+{
+  "sound": true,
+  "car_color": "blue",
+  "difficulty": "easy",
+  "grid": true,
+  "snake_color": "Green"
+}
